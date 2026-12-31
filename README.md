@@ -2,6 +2,21 @@
 
 [中文](README.md) | [English](README_EN.md)
 
+## 赞助商
+WorkAider AI API 中转站
+### 网站
+网站: https://sass.huamiangan.ai
+### 介绍
+WorkAider AI API 中转站｜首充即送 5 元额度
+模型绝不掺水，倍率明明白白。
+国内直连，无需翻墙。一个 API 入口，轻松调用 GPT、Claude、Gemini、Grok 四大主流模型系列。
+- GPT 计费倍率低至 0.06×
+- Claude 缓存命中率高达 99.9%
+🎁 首次充值，额外赠送 5 元额度！支持开票！
+💬 中转交流QQ 群　1136186286
+
+![6335126af098c307aeae8c85b65419fb](https://raw.githubusercontent.com/027xiguapi/code-box/main/public/6335126af098c307aeae8c85b65419fb.jpg)
+
 ## 网站
 1. 官网
 https://www.code-box.fun/
